@@ -2,8 +2,8 @@
 
 A SQL Server database for running a community library: members, books and other items, loans, fines, and events.
 
-**Course:** IST 659 Data Administration Concepts and Database Management, Syracuse University
-**Team:** Ashley Rauch, Zeek Moore, Cheikh Fall, Anthony Thomas
+**Course:** IST 659 Data Administration Concepts and Database Management, Syracuse University  
+**Team:** Ashley Rauch, Zeek Moore, Cheikh Fall, Anthony Thomas  
 **Tools:** Microsoft SQL Server (T-SQL), Microsoft Power Apps, Excel
 
 ---
@@ -36,7 +36,7 @@ We set out to design a database that handles the day-to-day work automatically a
 4. **SQL script.** One script that tears down and rebuilds the whole database, loads sample data, and adds the triggers.
 5. **User stories and app screens.** Wrote what members, staff, and instructors need to do, then built Power Apps screens for them.
 
-![Logical model](models/logical_model.png)
+![Logical model](logical_model.png)
 
 ### Tables
 
@@ -66,11 +66,11 @@ We set out to design a database that handles the day-to-day work automatically a
 
 | File | What it is |
 |---|---|
-| `sql/library_db.sql` | Full build script: tables, sample data, triggers |
-| `models/conceptual_model.png` | Conceptual data model |
-| `models/logical_model.png` | Logical data model |
-| `docs/data_requirements.xlsx` | Data requirements |
-| `docs/user_interface.pdf` | Power Apps screens |
-| `docs/final_presentation.pptx` | Final slide deck |
+| `library_db.sql` | Full build script: tables, sample data, triggers |
+| `conceptual_model.png` | Conceptual data model |
+| `logical_model.png` | Logical data model |
+| `data_requirements.xlsx` | Data requirements |
+| `user_interface.pdf` | Power Apps screens |
+| `final_presentation.pptx` | Final slide deck |
 
-To run it, open `sql/library_db.sql` in SQL Server Management Studio or Azure Data Studio and execute. It creates `library_db` if it doesn't exist.
+To run it, open `library_db.sql` in SQL Server Management Studio or Azure Data Studio and execute. It creates `library_db` if it doesn't exist.
